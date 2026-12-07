@@ -11,7 +11,7 @@ Features:
 -Users can save or remove their favourite recipes, with a live counter in the navigation bar that  keeps track of how many recipes they have saved
 -The details button on the Butter Mochi directs users to its recipe page where they can view the key ingredients and cooking time, and there is a read more and show less feature which expands or hides additional recipe information
 -Frequently asked questions (FAQ) section provides users with answers to common questions about Butter Mochi
--There is a contact form where users can enter their contact information, ask questions or suggest recipes. 
+-There is a contact form where users can enter their contact information, ask questions or suggest recipes 
  
 Image Credits
 Hero image: Scout magazine- https://scoutmagazine.ca heritage-asian-eaterys-colourful-mothers-day-lunch-now-available-for-pre-order/ 
@@ -25,4 +25,4 @@ Strawberry mochi: Rainbow Nourishments- https://www.rainbownourishments.com/vega
 Mango sago: Mango.org-  https://www.mango.org/recipes/tropical-mango-sago-chilled-tapioca-dessert/ 
 
 AI Tools Statement
-I used AI to help me understand the code from the class practice activty. It also helped me understand JavaScript, fix errors, double-check my work and understand where I made mistakes when my code wasn't working. 
+I used AI to help me understand the class practice activtys. It also helped me understand JavaScript, fix errors, double-check my work and understand where I made mistakes when my code wasn't working. 
