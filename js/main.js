@@ -71,11 +71,11 @@ if (noteBtn) {
     });
 }
 
-//Live charcter counter for the contact page 
+//Live character counter for the contact page 
 const message = document.querySelector("#message");
 const charCount = document.querySelector("#charCount");
 if (message) {
     message.addEventListener("input", () => {
-        charCount.textContent = message.value.length + " charcters";
+        charCount.textContent = message.value.length + " characters";
     });
 }

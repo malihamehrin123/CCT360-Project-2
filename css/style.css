@@ -71,6 +71,7 @@ header {
 
 .navbar .nav-link.active {
     color: var(--bs-primary-contrast);
+    font-weight: 700;
 }
 
 .navbar .drawer-body {
@@ -264,7 +265,7 @@ main.container {
     font-size: 20px;
 }
 
-.main.container .lead {
+main.container .lead {
     font-size: 20px;
 }
 
