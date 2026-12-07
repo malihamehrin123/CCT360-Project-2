@@ -68,3 +68,12 @@ if (noteBtn) {
         noteBtn.setAttribute("aria-expanded", !isHidden);
     });
 }
+
+//Live charcter counter for the contact page 
+const message = document.querySelector("#message");
+const charCount = document.querySelector("#charCount");
+if (message) {
+    message.addEventListener("input", () => {
+        charCount.textContent = message.value.length + " charcters";
+    });
+}
