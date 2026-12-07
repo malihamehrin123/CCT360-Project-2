@@ -21,7 +21,8 @@ function cardHTML(item) {
     </div>`;
 }
 const itemList = document.querySelector("#itemList");
-itemList.innerHTML = items.map(cardHTML).join("");
+if (itemList) {
+    itemList.innerHTML = items.map(cardHTML).join("");
 
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
@@ -43,6 +44,7 @@ itemList.addEventListener("click", event => {
     }
     savedCount.textContent = savedIds.length;
 });
+}
 
 //Dark Mode
 const themeBtn = document.querySelector("#themeBtn");
@@ -54,3 +56,15 @@ themeBtn.addEventListener("click", () => {
     themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
     themeBtn.setAttribute("aria-pressed", goDark);
 });
+
+//Read more and show less
+const note = document.querySelector("#note");
+const noteBtn = document.querySelector("#noteBtn");
+
+if (noteBtn) {
+    noteBtn.addEventListener("click", () => {
+        const isHidden = note.classList.toggle("d-none");
+        noteBtn.textContent = isHidden ? "Read more" : "Show less";
+        noteBtn.setAttribute("aria-expanded", !isHidden);
+    });
+}

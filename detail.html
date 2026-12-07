@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Details A Bite Out Of Life</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="module" src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar md:navbar-expand">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">
+                    A Bite Out Of Life 
+                </a>
+
+                <button type="button" class="btn-icon navbar-toggler" 
+                    data-bs-toggle="drawer"
+                    data-bs-target="#navbarNav"
+                    aria-controls="navbarNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <dialog class="drawer drawer-end" tabindex="-1" 
+                    id="navbarNav" aria-labelledby="navbarNavLabel">
+
+                    <div class="drawer-header">
+                        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+                        <button type="button" class="btn-close"
+                             data-bs-dismiss="drawer"
+                             aria-label="Close">
+                        </button>
+                  </div>
+                
+                    <div class="drawer-body">
+                        <ul class="navbar-nav">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Home</a>
+                                
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link active"
+                                   href="index.html#recipes">Recipes</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link"
+                                  href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+
+                        <button type="button" id="themeBtn"
+                        aria-pressed="false">
+                        Dark Mode
+                    </button>
+
+                    <span>Saved: <span id="savedCount">0</span></span>
+                    </div>
+                </dialog>
+            </div>
+        </nav>
+    </header>
+   <main class="container">
+    <h1>Butter Mochi</h1>
+    <p class="lead">
+        Soft and chewy mochi with a rich, buttery flavour
+    </p>
+    <div class="row g-4">
+        <div class="col-12 md:col-8">
+            <h2>Recipe Overview</h2>
+
+            <img src="images/butter mochi.jpg"
+            class="w-100"
+            alt="Butter mochi squares">
+
+            <p>Butter mochi is a sweet dessert with a soft,
+                chewy texture and a rich buttery flavour</p>
+
+        <p id="note" class="d-none">
+            Butter mochi is a popular asian desert made with
+            rice flour, butter and coconut milk. It has a 
+            golden exterior and a soft, chewy center.</p>
+        
+        <button type="button" id="noteBtn"
+        class="btn-solid theme-primary"
+        aria-controls="note" aria-expanded="false">
+        Read more
+    </button>
+
+    <h2> Frequently Asked Questions</h2>
+    <details class="accordion-item" name="faq">
+        <summary class="accordion-header">
+            What makes butter mochi chewy?
+        </summary>
+        <div class="accordion-body">
+            Rice flour gives butter mochi its chewy texture
+        </div>
+    </details>
+    <details class="accordion-item" name="faq">
+    <summary class="accordion-header">
+        Can butter mochi be served cold?
+    </summary>
+    <div class="accordion-body">
+        Yes, it can be served chilled or at room temperature
+    </div>
+</details>
+        </div>
+
+        <aside class="col-12 md:col-4">
+            <h2>Recipe Information</h2>
+            <ul>
+                <li>Category: Dessert</li>
+                <li>Time: 1 hr 45 min</li>
+                <li>Difficulty: Easy</li>
+            </ul>
+        </aside>
+    </div>
+   </main>
+    <footer class="container-fluid">
+        <p>&copy; A Bite Out Of Life</p>
+    </footer>
+</body>
+</html>
