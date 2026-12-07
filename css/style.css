@@ -1,5 +1,362 @@
-.ingredients-grid {
+:root {
+    --bs-primary-bg: #943f49;
+    --bs-primary-fg: #943f49;
+    --bs-primary-fg-emphasis: #481C17;
+    --bs-primary-border: #943f49;
+    --bs-primary-focus-ring: #943f49;
+    --bs-primary-contrast: #FBF4E9; 
+
+    --secondary: #F4D1CC; 
+    --background: #FBF4E9;
+    --text-colour: #481C17;
+    --spacing: 20px;
+    --radius: 12px; 
+}
+
+.btn-solid.theme-primary {
+    --bs-theme-bg: #943F49;
+    --bs-theme-border: #943F49;
+    --bs-theme-contrast: #FBF4E9;
+}
+
+body {
+    font-family: 'Mada', sans-serif;
+    font-size: 18px;
+    background-color: var(--background);
+    color: var(--text-colour);
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 700;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    font-weight: 700;
+}
+
+h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+header {
+    background-color: var(--bs-primary-bg);
+    color: var(--bs-primary-contrast);
+    padding: 20px;
+}
+
+.navbar {
+    background-color: var(--bs-primary-bg);
+    color: var(--bs-primary-contrast);
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: var(--bs-primary-contrast);
+}
+
+.nav-link {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--bs-primary-contrast);
+}
+
+.navbar .nav-link.active {
+    color: var(--bs-primary-contrast);
+}
+
+.navbar .drawer-body {
+    background-color: var(--bs-primary-bg);
+    color: var(--bs-primary-contrast);
+    font-family: 'Playfair Display', serif;
+}
+
+#themeBtn {
+    background-color: var(--bs-primary-bg);
+    color: var(--bs-primary-contrast);
+    border: 2px solid var(--bs-primary-contrast);
+    border-radius: 8px;
+    padding: 5px 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+}
+
+@media (min-width: 768px) {
+    .navbar .drawer {
+        flex: 1;
+    }
+    .navbar .drawer-body {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 30px;
+    }
+    .navbar-nav {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+.hero {
+    background-color: var(--secondary);
+    color: var(--text-colour);
+    padding: 0;
+}
+
+.hero .row {
+    margin: 0;
+}
+
+.hero-text {
+    padding: 30px 55px;
+}
+
+.hero-image {
+    padding: 0;
+}
+
+.hero p {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.hero .btn-solid {
+    font-family: 'Playfair Display' serif;
+    font-size: 20px;
+    font-weight: 600;
+    padding: 12px 30px;
+}
+
+.hero img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+#recipes {
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#recipes h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.card {
+    border: none;
+    border-radius: var(--radius);
+    padding: 15px 20px;
+    gap: 0;
+}
+
+.card img {
+    width: 100%;
+    height: 105px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 3px 0 0;
+    gap: 0;
+}
+
+.card-title {
+    color: var(--text-colour);
+    font-size: 20px;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.card p {
+    color: #000000;
+    font-size: 13px;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.card .recipe-meta {
+    font-size: 11px;
+    margin-bottom: 2px;
+}
+
+.card-actions {
+    display: flex;
+    gap: 4px;
+    margin-top: auto;
+    padding: 6px;
+}
+
+.card-actions .btn-solid {
+    font-family: 'Mada', sans-serif;
+    font-size: 11px;
+    width: 56px;
+    min-height: 0;
+    line-height: 1.2;
+    padding: 3px 5px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.recipe-1 {
+    background-color: #F7D6D4;
+}
+
+.recipe-2 {
+    background-color: #D5DFC0;
+}
+
+.recipe-3 {
+    background-color: #F5E4B7;
+}
+
+.recipe-4 {
+    background-color: #DDD2E9;
+}
+
+.recipe-5 {
+    background-color: #f3ceb7;
+}
+
+.recipe-6 {
+    background-color: #D2E3ED;
+}
+
+.recipe-7 {
+    background-color: #E8B4AE;
+}
+
+.recipe-8 {
+    background-color: #F8EBC9;
+}
+
+.is-saved {
+    outline: 3px solid var(--bs-primary-border);
+}
+.ingredients-grid,
+.ingredient-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 10px;
+}
+
+.ingredients-grid div,
+.ingredient-grid div {
+    background-color: var(--secondary);
+    color: var(--text-colour);
+    padding: 15px;
+    border-radius: var(--radius);
+}
+
+main.container {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 20px;
+}
+
+.main.container .lead {
+    font-size: 20px;
+}
+
+main.container img {
+    border-radius: var(--radius);
+    max-height: 400px;
+    object-fit: cover;
+}
+
+.accordion-item {
+    background-color: var(--secondary);
+    color: var(--text-colour);
+    border-radius: var(--radius);
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.accordion-header {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.accordion-body {
+    font-size: 20px;
+    padding-top: 10px;
+}
+
+#noteBtn {
+    margin-bottom: 25px;
+}
+.form-field {
+    margin-bottom: var(--spacing);
+}
+
+.form-label {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.form-control {
+    font-size: 18px;
+}
+
+footer {
+    background-color: var(--bs-primary-bg);
+    color: var(--bs-primary-contrast);
+    padding: 25px;
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+}
+
+footer p {
+    margin: 0;
+}
+
+[data-bs-theme="dark"] body {
+    background-color: #202020;
+    color: #FBF4E9;
+}
+
+@media (max-width: 767px) {
+    header {
+        padding: 10px;
+    }
+
+    .navbar-brand {
+        font-size: 24px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 28px;
+    }
+
+    .hero-text {
+        padding: 25px;
+    }
+
+    .hero img {
+        height: 250px;
+        min-height: 0;
+    }
+
+    .card img {
+        height: 160px;
+    }
+
+    footer {
+        font-size: 18px;
+    }
 }
