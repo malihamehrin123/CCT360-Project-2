@@ -25,4 +25,4 @@ Strawberry mochi: Rainbow Nourishments- https://www.rainbownourishments.com/vega
 Mango sago: Mango.org-  https://www.mango.org/recipes/tropical-mango-sago-chilled-tapioca-dessert/ 
 
 AI Tools Statement
-I used AI to help me understand the class practice activtys. It also helped me understand JavaScript, fix errors, double-check my work and understand where I made mistakes when my code wasn't working. 
+I used AI to help me understand the class practice activities. It also helped me understand JavaScript, fix errors, double-check my work and understand where I made mistakes when my code wasn't working. 
